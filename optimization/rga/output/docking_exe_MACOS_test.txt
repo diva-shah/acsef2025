@@ -1,0 +1,1 @@
+sh: /Users/divashah/Downloads/acsef2025/optimization/rga/autogrow/docking/docking_executables/vina/autodock_vina_1_1_2_mac/bin/vina: Bad CPU type in executable
